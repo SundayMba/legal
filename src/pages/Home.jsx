@@ -9,6 +9,7 @@ import {
   testimonials,
   insights,
   accolades,
+  heroSlides,
 } from "../data/site";
 import Reveal from "../components/Reveal";
 import CtaBand from "../components/CtaBand";
@@ -18,6 +19,18 @@ export default function Home() {
     <>
       {/* ============ HERO ============ */}
       <section className="hero">
+        <div className="hero__media" aria-hidden="true">
+          {heroSlides.map((slide, i) => (
+            <div
+              key={slide.src}
+              className="hero__slide"
+              style={{
+                backgroundImage: `url(${slide.src})`,
+                animationDelay: `${i * 6}s`,
+              }}
+            />
+          ))}
+        </div>
         <div className="hero__bg" aria-hidden="true">
           <div className="hero__grid" />
           <div className="hero__glow" />
@@ -178,7 +191,11 @@ export default function Home() {
               <Reveal key={m.name} delay={i * 90}>
                 <Link to="/team" className="member">
                   <div className="member__photo">
-                    <span className="member__initials">{m.initials}</span>
+                    {m.photo ? (
+                      <img src={m.photo} alt={m.name} loading="lazy" />
+                    ) : (
+                      <span className="member__initials">{m.initials}</span>
+                    )}
                   </div>
                   <div className="member__body">
                     <span className="member__focus">{m.focus}</span>

@@ -277,12 +277,63 @@
   overflow: hidden;
 }
 
+/* Animated image slideshow behind the hero */
+.hero__media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.hero__slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  filter: brightness(1.12) saturate(1.05);
+  animation: heroFade 30s infinite;
+  will-change: opacity, transform;
+}
+
+@keyframes heroFade {
+  0% {
+    opacity: 0;
+    transform: scale(1);
+  }
+  3% {
+    opacity: 1;
+  }
+  17% {
+    opacity: 1;
+  }
+  20% {
+    opacity: 0;
+    transform: scale(1.09);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.09);
+  }
+}
+
+/* If motion is reduced, hold a single still frame instead of cycling */
+@media (prefers-reduced-motion: reduce) {
+  .hero__slide {
+    animation: none;
+  }
+  .hero__slide:first-child {
+    opacity: 1;
+  }
+}
+
 .hero__bg {
   position: absolute;
   inset: 0;
+  /* Gradient overlay: just enough darkness on the left for legible text, clearing toward the imagery */
   background:
-    radial-gradient(120% 80% at 80% -10%, rgba(194, 161, 91, 0.18), transparent 60%),
-    linear-gradient(160deg, #0b1a2e 0%, #0d2138 55%, #0a1727 100%);
+    radial-gradient(120% 80% at 82% -10%, rgba(194, 161, 91, 0.2), transparent 58%),
+    linear-gradient(100deg, rgba(8, 17, 29, 0.82) 0%, rgba(9, 20, 34, 0.55) 46%, rgba(9, 20, 34, 0.22) 100%),
+    linear-gradient(180deg, rgba(11, 26, 46, 0.05) 0%, rgba(8, 17, 29, 0.42) 100%);
 }
 
 .hero__grid {
@@ -320,23 +371,25 @@
 
 .hero__title {
   font-family: var(--serif);
-  font-size: clamp(2.7rem, 6.4vw, 5.3rem);
-  line-height: 1.02;
+  font-size: clamp(2.5rem, 5.8vw, 4.8rem);
+  line-height: 1.06;
   letter-spacing: -0.015em;
   color: #fff;
   margin-bottom: 28px;
+  text-shadow: 0 2px 24px rgba(6, 14, 24, 0.45);
 }
 
 .hero__title em {
-  font-style: italic;
+  font-style: normal;
   color: var(--gold-soft);
 }
 
 .hero__lead {
   font-size: clamp(1.05rem, 1.5vw, 1.25rem);
-  color: var(--on-dark-soft);
-  max-width: 64ch;
+  color: #d4dce4;
+  max-width: 60ch;
   margin-bottom: 38px;
+  text-shadow: 0 1px 16px rgba(6, 14, 24, 0.5);
 }
 
 .hero__actions {
@@ -642,13 +695,45 @@
   aspect-ratio: 4 / 3.4;
   display: grid;
   place-items: center;
+  overflow: hidden;
   background:
     radial-gradient(120% 100% at 50% 0%, rgba(194, 161, 91, 0.16), transparent 60%),
     linear-gradient(160deg, #0d2138, #0a1727);
 }
 
 .member--full .member__photo {
-  aspect-ratio: 4 / 3.1;
+  aspect-ratio: 4 / 3.6;
+}
+
+.member__photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  filter: grayscale(100%) contrast(1.02);
+  transition: transform 0.7s var(--ease), filter 0.5s var(--ease);
+}
+
+/* Subtle navy wash so portraits stay on-brand; clears to full colour on hover */
+.member__photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11, 26, 46, 0) 45%, rgba(8, 17, 29, 0.5) 100%);
+  opacity: 1;
+  transition: opacity 0.5s var(--ease);
+  z-index: 1;
+}
+
+.member:hover .member__photo img {
+  transform: scale(1.05);
+  filter: grayscale(0%) contrast(1);
+}
+
+.member:hover .member__photo::after {
+  opacity: 0.65;
 }
 
 .member__initials {
@@ -730,10 +815,10 @@
 
 .tst__quote {
   font-family: var(--serif);
-  font-size: 1.32rem;
-  line-height: 1.45;
+  font-size: 1.26rem;
+  line-height: 1.5;
   color: var(--ink);
-  font-style: italic;
+  font-style: normal;
   margin-bottom: 26px;
 }
 

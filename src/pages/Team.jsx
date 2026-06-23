@@ -22,7 +22,11 @@ export default function Team() {
               <Reveal key={m.name} delay={(i % 3) * 80}>
                 <article className="member member--full">
                   <div className="member__photo">
-                    <span className="member__initials">{m.initials}</span>
+                    {m.photo ? (
+                      <img src={m.photo} alt={m.name} loading="lazy" />
+                    ) : (
+                      <span className="member__initials">{m.initials}</span>
+                    )}
                   </div>
                   <div className="member__body">
                     <span className="member__focus">{m.focus}</span>
