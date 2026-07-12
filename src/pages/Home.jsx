@@ -1,5 +1,5 @@
-import { Link } from "react-router-dom";
-import { ArrowRight, ArrowUpRight, Quote } from "lucide-react";
+import { Link } from 'react-router-dom';
+import { ArrowRight, ArrowUpRight, Quote } from 'lucide-react';
 import {
   brand,
   stats,
@@ -10,9 +10,9 @@ import {
   insights,
   accolades,
   heroSlides,
-} from "../data/site";
-import Reveal from "../components/Reveal";
-import CtaBand from "../components/CtaBand";
+} from '../data/site';
+import Reveal from '../components/Reveal';
+import CtaBand from '../components/CtaBand';
 
 export default function Home() {
   return (
@@ -45,9 +45,10 @@ export default function Home() {
               <em> decisions that define</em> your future.
             </h1>
             <p className="hero__lead">
-              {brand.name} is a full-service firm of advocates and advisers. For over three
-              decades we have represented enterprises, institutions and individuals through their
-              most consequential matters — with rigour, discretion and resolve.
+              {brand.name} is a full-service firm of advocates and advisers. For
+              over three decades we have represented enterprises, institutions
+              and individuals through their most consequential matters — with
+              rigour, discretion and resolve.
             </p>
             <div className="hero__actions">
               <Link to="/contact" className="btn btn--gold">
@@ -88,13 +89,15 @@ export default function Home() {
           </Reveal>
           <Reveal className="intro__right" delay={120}>
             <p className="lead">
-              Founded in {brand.established}, {brand.name} has grown from a Lagos litigation
-              chambers into one of the region's most respected full-service firms.
+              Founded in {brand.established}, {brand.name} has grown from an
+              Abuja litigation chambers into one of the region's most respected
+              full-service firms.
             </p>
             <p className="muted">
-              Our clients return to us not only for technical mastery, but for clarity under
-              pressure. We translate complex legal questions into decisive commercial advice —
-              and we stand with our clients from first instruction through to resolution.
+              Our clients return to us not only for technical mastery, but for
+              clarity under pressure. We translate complex legal questions into
+              decisive commercial advice - and we stand with our clients from
+              first instruction through to resolution.
             </p>
             <Link to="/about" className="tlink">
               More about us <ArrowRight size={15} />
@@ -109,7 +112,9 @@ export default function Home() {
           <Reveal className="sec-head">
             <span className="eyebrow">Practice Areas</span>
             <div className="sec-head__row">
-              <h2 className="h-section">Counsel across every discipline that matters.</h2>
+              <h2 className="h-section">
+                Counsel across every discipline that matters.
+              </h2>
               <Link to="/practice-areas" className="tlink sec-head__link">
                 View all areas <ArrowRight size={15} />
               </Link>
@@ -142,13 +147,15 @@ export default function Home() {
       <section className="section--ink section values">
         <div className="container container--wide values__grid">
           <Reveal className="values__intro">
-            <span className="eyebrow eyebrow--light">Why clients choose us</span>
-            <h2 className="h-section" style={{ color: "var(--on-dark)" }}>
+            <span className="eyebrow eyebrow--light">
+              Why clients choose us
+            </span>
+            <h2 className="h-section" style={{ color: 'var(--on-dark)' }}>
               The standards we are unwilling to compromise.
             </h2>
             <p className="lead">
-              Reputations are built over decades and tested in moments. These principles govern
-              how we work — on every matter, for every client.
+              Reputations are built over decades and tested in moments. These
+              principles govern how we work — on every matter, for every client.
             </p>
             <Link to="/about" className="tlink">
               Our approach <ArrowRight size={15} />
@@ -179,7 +186,9 @@ export default function Home() {
           <Reveal className="sec-head">
             <span className="eyebrow">Our People</span>
             <div className="sec-head__row">
-              <h2 className="h-section">Senior practitioners who lead from the front.</h2>
+              <h2 className="h-section">
+                Senior practitioners who lead from the front.
+              </h2>
               <Link to="/team" className="tlink sec-head__link">
                 Meet the team <ArrowRight size={15} />
               </Link>
@@ -214,7 +223,9 @@ export default function Home() {
         <div className="container container--wide">
           <Reveal className="center sec-head--center">
             <span className="eyebrow eyebrow--center">In their words</span>
-            <h2 className="h-section">Trusted on the matters that cannot go wrong.</h2>
+            <h2 className="h-section">
+              Trusted on the matters that cannot go wrong.
+            </h2>
           </Reveal>
           <div className="tst-grid">
             {testimonials.map((t, i) => (

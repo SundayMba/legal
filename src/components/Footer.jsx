@@ -9,7 +9,9 @@ export default function Footer() {
       <div className="container container--wide">
         <div className="footer__top">
           <div className="footer__brand">
-            <span className="brand__mark brand__mark--lg">{brand.mark}</span>
+            <span className="brand__mark brand__mark--lg">
+              <img src={brand.logo} alt="" />
+            </span>
             <h3 className="footer__name">{brand.name}</h3>
             <p className="footer__tag">{brand.tagline}</p>
             <p className="footer__blurb">

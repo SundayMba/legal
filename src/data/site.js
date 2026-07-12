@@ -1,5 +1,5 @@
 /* =========================================================
-   Central content source for Adeyemi & Associates.
+   Central content source for Ekenma Ebere & Co.
    Replace copy / names / images here to rebrand the site.
    ========================================================= */
 
@@ -19,18 +19,19 @@ import {
 } from 'lucide-react';
 
 export const brand = {
-  name: 'Oden & Associates',
-  short: 'Oden',
-  mark: 'A&A',
+  name: 'Ekenma Ebere & Co.',
+  short: 'Ekenma',
+  mark: 'E&C',
+  logo: '/logo.svg',
   tagline: 'Barristers · Solicitors · Notaries Public',
   established: 1992,
-  phone: '+234 (0) 1 234 5678',
-  phoneHref: 'tel:+23412345678',
-  email: 'counsel@oden.com',
-  emailHref: 'mailto:counsel@adeyemilaw.com',
+  phone: '+234 8131699732',
+  phoneHref: 'tel:+2348131699732',
+  email: 'counsel@ekenma.com',
+  emailHref: 'mailto:counsel@ekenma.com',
   address: {
-    line1: '14 Marina Crescent, 7th Floor',
-    line2: 'Victoria Island, Lagos, Nigeria',
+    line1: 'Abuja Shopping Mall, Maputo Street',
+    line2: 'Wuse Zone 3, Abuja 904101, Federal Capital Territory',
   },
   hours: 'Mon – Fri · 8:30am – 6:00pm',
   // Formspree: create a form at https://formspree.io and paste its ID here
@@ -179,13 +180,12 @@ export const values = [
 
 export const team = [
   {
-    name: 'Chief Adebayo Adeyemi',
-    role: 'Founding Partner · SAN',
+    name: 'Ekenma Ebere',
+    role: 'Founding Partner',
     focus: 'Litigation & Arbitration',
-    bio: 'A Senior Advocate with three decades at the bar, Chief Adeyemi has appeared in landmark commercial and constitutional matters before the apex courts.',
-    initials: 'AA',
-    photo:
-      'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&h=800&q=80&crop=faces',
+    bio: 'With three decades at the bar, Ekenma Ebere has appeared in landmark commercial and constitutional matters before the apex courts.',
+    initials: 'EE',
+    photo: '/image.jpeg',
   },
   {
     name: 'Funmilayo Okonkwo',
@@ -193,8 +193,7 @@ export const team = [
     focus: 'Corporate & Energy',
     bio: "Funmilayo leads the firm's corporate group, advising multinationals and sponsors on cross-border M&A and energy transactions.",
     initials: 'FO',
-    photo:
-      'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&h=800&q=80&crop=faces',
+    photo: '/image.jpeg',
   },
   {
     name: 'Ibrahim Suleiman',
@@ -202,8 +201,7 @@ export const team = [
     focus: 'Banking & Finance',
     bio: 'Ibrahim structures lending and restructuring transactions for leading financial institutions across West Africa.',
     initials: 'IS',
-    photo:
-      'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&h=800&q=80&crop=faces',
+    photo: '/image.jpeg',
   },
   {
     name: 'Ngozi Eze',
@@ -211,8 +209,7 @@ export const team = [
     focus: 'Dispute Resolution',
     bio: 'A formidable advocate, Ngozi has secured favourable awards in high-value institutional arbitrations.',
     initials: 'NE',
-    photo:
-      'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&h=800&q=80&crop=faces',
+    photo: '/image.jpeg',
   },
   {
     name: 'Tunde Bakare',
@@ -220,8 +217,7 @@ export const team = [
     focus: 'Real Estate',
     bio: 'Tunde advises developers and investors on acquisitions, title perfection and complex property disputes.',
     initials: 'TB',
-    photo:
-      'https://images.unsplash.com/photo-1566492031773-4f4e44671857?auto=format&fit=crop&w=800&h=800&q=80&crop=faces',
+    photo: '/image.jpeg',
   },
   {
     name: 'Amara Nwosu',
@@ -229,8 +225,7 @@ export const team = [
     focus: 'Private Client',
     bio: 'Amara guides families and individuals through succession planning, trusts and estate administration.',
     initials: 'AN',
-    photo:
-      'https://images.unsplash.com/photo-1611432579699-484f7990b127?auto=format&fit=crop&w=800&h=800&q=80&crop=faces',
+    photo: '/image.jpeg',
   },
 ];
 
@@ -320,7 +315,7 @@ export const insights = [
 export const testimonials = [
   {
     quote:
-      'Adeyemi & Associates combined sharp commercial instinct with genuine courtroom mastery. They protected our position when it mattered most.',
+      'Ekenma Ebere & Co. combined sharp commercial instinct with genuine courtroom mastery. They protected our position when it mattered most.',
     name: 'Group General Counsel',
     org: 'Pan-African energy group',
   },
@@ -341,7 +336,7 @@ export const testimonials = [
 export const milestones = [
   {
     year: '1992',
-    text: 'Founded as a litigation chambers in Lagos by Chief Adebayo Adeyemi.',
+    text: 'Founded as a litigation chambers in Abuja by Ekenma Ebere.',
   },
   {
     year: '2001',

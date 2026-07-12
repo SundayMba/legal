@@ -20,13 +20,17 @@ export default function About() {
         <div className="container container--wide about-story__grid">
           <Reveal className="about-story__media">
             <div className="about-story__frame">
-              <span className="about-story__mark">{brand.mark}</span>
+              <img
+                className="about-story__logo"
+                src={brand.logo}
+                alt={`${brand.name} logo`}
+              />
               <span className="about-story__estd">Est. {brand.established}</span>
             </div>
           </Reveal>
           <Reveal className="about-story__text" delay={120}>
             <span className="eyebrow">Our story</span>
-            <h2 className="h-section">From a Lagos chambers to a full-service firm.</h2>
+            <h2 className="h-section">From an Abuja chambers to a full-service firm.</h2>
             <p className="muted">
               {brand.name} began as a litigation chambers with a simple conviction: that careful
               preparation and absolute integrity win the trust of clients and the respect of the

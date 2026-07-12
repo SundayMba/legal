@@ -30,7 +30,7 @@ export default function Navbar() {
     <header className={`nav ${scrolled ? "nav--solid" : ""}`}>
       <div className="nav__topbar">
         <div className="container container--wide nav__topbar-inner">
-          <span className="nav__estd">Est. {brand.established} · Lagos</span>
+          <span className="nav__estd">Est. {brand.established} · Abuja</span>
           <div className="nav__topbar-links">
             <a href={brand.phoneHref}>
               <Phone size={14} /> {brand.phone}
@@ -44,7 +44,9 @@ export default function Navbar() {
 
       <div className="container container--wide nav__bar">
         <Link to="/" className="brand" aria-label={`${brand.name} home`}>
-          <span className="brand__mark">{brand.mark}</span>
+          <span className="brand__mark">
+            <img src={brand.logo} alt="" />
+          </span>
           <span className="brand__text">
             <span className="brand__name">{brand.name}</span>
             <span className="brand__tag">{brand.tagline}</span>
